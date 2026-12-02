@@ -52,19 +52,6 @@ clipai/
 - `script.js`: interações implementadas com JavaScript.
 - `appsvideoscursos.jpg` e `youtubeshortslogo.jpg`: imagens utilizadas como recursos visuais.
 
-## Como executar o projeto
-
-O ClipAI é uma página estática. Não é necessário instalar dependências para abrir a versão atual.
-
-1. Acesse o [repositório ClipAI](https://github.com/nicolas-mendess/clipai).
-2. Clique em **Code** e escolha **Download ZIP**.
-3. Extraia o arquivo em seu computador.
-4. Abra a pasta extraída.
-5. Execute o arquivo `index.html` em um navegador.
-
-
-Abra o arquivo `index.html` no navegador. Também é possível abrir a pasta no Visual Studio Code e utilizar a extensão **Live Server**.
-
 ## Objetivo acadêmico
 
 O desenvolvimento do ClipAI permite aplicar conhecimentos de estruturação HTML, estilização com CSS e implementação de interações com JavaScript. O projeto também considera aspectos de organização visual, usabilidade e acessibilidade no desenvolvimento de interfaces web.
